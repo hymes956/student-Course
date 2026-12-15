@@ -1,6 +1,9 @@
 # 工作区内部记忆（AI 助手的工作笔记，不属于项目产物）
 .workbuddy-ai/
 
+# 已拆分为独立仓库：平面图 → 3D 模型（floorplan3d，单独仓库）
+floorplan3d/
+
 # macOS
 .DS_Store
 
